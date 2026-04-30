@@ -1,6 +1,6 @@
 # IPR-Article
 
-📝 Article: Importance of Intellectual Property Rights in the Digital Age
+Article: Importance of Intellectual Property Rights in the Digital Age
 
 In today’s rapidly evolving digital world, innovation and creativity have become the backbone of economic growth and technological advancement. From software applications and cybersecurity tools to digital content and online businesses, intellectual creations are everywhere. However, with the ease of sharing and accessing information online, the risk of copying, misuse, and unauthorized distribution has increased significantly. This is where Intellectual Property Rights (IPR) play a vital role in protecting original ideas and ensuring that creators receive recognition and benefits for their work.
 
